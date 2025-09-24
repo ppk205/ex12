@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/ch12_ex1_sqlGateway_sol">
+    <Resource
+            name="jdbc/murach"
+            auth="Container"
+            type="javax.sql.DataSource"
+            driverClassName="com.mysql.cj.jdbc.Driver"
+            url="jdbc:mysql://websql1.mysql.database.azure.com:3306/murach?sslMode=REQUIRED&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC&amp;characterEncoding=UTF-8"
+            username="ppk123"
+            password="Pnkd19421978@"
+            initialSize="5"
+            maxActive="100"
+            maxIdle="30"
+            maxWait="10000"
+            testOnBorrow="true"
+            validationQuery="SELECT 1"
+            logAbandoned="true"
+            removeAbandoned="true"
+            removeAbandonedTimeout="60" />
+</Context>
